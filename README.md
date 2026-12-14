@@ -12,11 +12,11 @@ To run the App, follow the following steps:
 
 #Dependencies
 
-To install the dependencies please run **npm i** once backend folder and another in client folder
+Use Node.js 24 and run `npm ci` in both the `backend` and `client` folders.
 Backend Dependencies:
 
 1. Axios
-2. bycrypt
+2. bcryptjs
 3. passport
 4. express
 5. nodemailer
@@ -143,9 +143,9 @@ The backend runs on port 5000 and the Frontend runs on port 3000
 
 *docker-compose.yml* runs the two docker files(one for backend and another for frontend)
 
-The Docker file for backend runs commands **npm i** to install dependencies and **node index** to run the backend in *./Backend* directory
+The backend Dockerfile runs `npm ci` to install dependencies. Docker Compose starts the backend with `node index.js`.
 
-The Docker file for frontend runs commands **npm i** to install dependencies and **npm start** to run the front in *./client* directory
+The client Dockerfile runs `npm ci` to install dependencies. Docker Compose starts the client on port 3000.
 
 #Backing Service
 
