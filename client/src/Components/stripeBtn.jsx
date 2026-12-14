@@ -1,6 +1,6 @@
 import React, { Component, Fragment } from "react";
 import StripeCheckout from "react-stripe-checkout";
-import axios from "../../node_modules/axios";
+import axios from "axios";
 const publishableKey = "pk_test_ehyd5U1bJZcul9sAObB3D8fV00XSCtZpBn";
 export class stripeBtn extends Component {
   constructor(props) {

@@ -55,7 +55,7 @@ router.delete('/:id', async (req,res) => {
   try {
     const id = req.params.id;
     if (id.match(/^[0-9a-fA-F]{24}$/)) {
-      const deletedPlace = await Place.findByIdAndRemove(id)
+      const deletedPlace = await Place.findByIdAndDelete(id)
       if (deletedPlace) {
         res.json({msg:'Place was deleted successfully', data: deletedPlace})
       }
